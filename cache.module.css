@@ -1,0 +1,89 @@
+/* The cache chip and its popover, in the look of the status bar's other segments. Elanor's tokens only. */
+
+.chip {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 4px;
+	/* Even an icon-only cold cache needs a usable tap target. */
+	min-inline-size: 24px;
+	min-block-size: 24px;
+	padding-block: 2px;
+	padding-inline: 4px;
+	border: var(--semantic-dimension-border-width-default) solid transparent;
+	border-radius: var(--semantic-dimension-radius-small);
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	letter-spacing: inherit;
+	line-height: 1.35;
+	white-space: nowrap;
+	cursor: pointer;
+}
+
+@media (hover: hover) {
+	.chip:hover {
+		background: var(--semantic-color-background-fill-ghost-neutral-hover);
+	}
+}
+
+.chip:active,
+.chip[data-popup-open] {
+	background: var(--semantic-color-background-fill-ghost-neutral-active);
+}
+
+.chip:focus-visible {
+	border-color: var(--semantic-color-focus-ring);
+	outline: var(--semantic-dimension-border-width-focus-halo) solid var(--semantic-color-focus-halo);
+	outline-offset: 0;
+}
+
+/* Amber only while Pi keeps the cache warm, blue once it is cold; anything between stays as quiet as the bar's text. */
+.state {
+	display: inline-flex;
+}
+
+.state > svg,
+.miss > svg {
+	flex: none;
+	inline-size: 16px;
+	block-size: 16px;
+}
+
+.chip[data-cache="held"] {
+	color: var(--semantic-color-text-warning);
+}
+
+.chip[data-cache="cold"] .state {
+	color: var(--semantic-color-text-information);
+}
+
+.miss {
+	display: inline-flex;
+	align-items: center;
+	gap: 2px;
+	color: var(--semantic-color-text-negative);
+	font-weight: 600;
+}
+
+.detail {
+	max-inline-size: 20rem;
+}
+
+.detail p {
+	margin-block: 6px 0;
+}
+
+.stop {
+	margin-block-start: 10px;
+}
+
+.heading {
+	margin-block: 10px 0;
+	font: inherit;
+	font-weight: 600;
+}
+
+.note {
+	color: var(--semantic-color-text-secondary);
+}

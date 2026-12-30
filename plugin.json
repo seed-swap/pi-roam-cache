@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "janbam.cache",
+	"version": "0.1.0",
+	"title": "Cache",
+	"description": "Shows in the status bar whether this conversation's prompt cache is warm, held warm or cold, and when a request missed it.",
+	"icon": "bolt",
+	"requires": ["janbam.statusbar", "pi.harness", "pi.providers", "pi.sessions"]
+}
