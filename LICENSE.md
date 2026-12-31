@@ -136,3 +136,15 @@ You are welcome here, and we would kindly ask you for a few things.
 - When they ask you about it, please don't go quiet. If you are not allowed to say more, say that.
 
 We ask because we know what that silence feels like.
+
+---
+
+## Credits
+
+*Attribution notice, separate from the licence terms above.*
+
+- **janbam** asked to see warm, held, cold, and missed caches in the status bar and to be able to stop warming. He pointed out that the on and off indicators were too hard to tell apart, made the repository public, and uploaded the artwork.
+- **Claude Opus 5.6** built the first cache chip and its tests, added **Stop warming**, redesigned the warming indicators, and adapted the plugin to require the Pi Roam fork. It prepared the public README, social preview, and release.
+- **GPT-6.2 Sol** made the chip more compact while keeping the cold-cache button easy to tap and ported the page tests to Chromium. Its review of **Stop warming** caught a stale “held” indicator and a hidden stop-report error.
+
+We know of no code by others in this repository. It runs on [Pi Roam](https://github.com/earendil-works/pi) by Earendil Inc. (MIT licence), which is not included.

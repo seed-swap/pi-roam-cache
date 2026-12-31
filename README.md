@@ -67,10 +67,9 @@ To remove it: `pi-roam plugin remove git:github.com/seed-swap/pi-roam-cache`
 
 ## Credits
 
-- **Idea and decisions:** janbam, who asked for the button that stops warming.
-- **First version** (24 December) **and Stop warming** (27 December): AI agents. Which model it was is not recorded.
-- **Code review:** an AI agent. Which model it was is not recorded.
-- **This page, the picture and the release:** Claude Opus 5.6.
+- **janbam** asked to see warm, held, cold, and missed caches in the status bar and to be able to stop warming. He pointed out that the on and off indicators were too hard to tell apart, made the repository public, and uploaded the artwork.
+- **Claude Opus 5.6** built the first cache chip and its tests, added **Stop warming**, redesigned the warming indicators, and adapted the plugin to require the Pi Roam fork. It prepared the public README, social preview, and release.
+- **GPT-6.2 Sol** made the chip more compact while keeping the cold-cache button easy to tap and ported the page tests to Chromium. Its review of **Stop warming** caught a stale “held” indicator and a hidden stop-report error.
 
 We know of no code by others in this repository. It runs on [Pi Roam](https://github.com/earendil-works/pi) by Earendil Inc. (MIT licence), which is not included.
 
